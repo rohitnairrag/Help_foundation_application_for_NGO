@@ -38,7 +38,7 @@ def main():
     fer=st.text_input('enter the average children born to each woman in a country')
     lf=st.text_input('enter the average life expectancy of a country')
     
-    in_data=[ch_n,exp,hel,imp,inc,inf,lf,fer,lf]
+    in_data=[ch_n,exp,hel,imp,inc,inf,lf,fer,gdp]
     if st.button('Predict'):
         response=prediction(in_data)
         st.success(response)
